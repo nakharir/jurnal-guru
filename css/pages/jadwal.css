@@ -1,0 +1,98 @@
+#grid table {
+  min-width: 900px;
+  table-layout: fixed;
+}
+
+#grid th:first-child {
+  width: 140px;
+}
+
+.lesson {
+  background: var(--primary-soft);
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  padding: 0.65rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.lesson .actions {
+  margin-top: 0.25rem;
+}
+
+.free {
+  width: 100%;
+  min-height: 48px;
+  border: 1.5px dashed #d97706;
+  background: var(--warning-soft);
+  color: var(--warning);
+  border-radius: 8px;
+  padding: 0.65rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.free:hover {
+  background: #fde68a;
+}
+
+.break-cell {
+  color: var(--muted);
+  text-align: center;
+  background: var(--surface-soft);
+}
+
+.mobile-schedule {
+  display: none;
+}
+
+.day-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.day-tab {
+  min-height: 48px;
+  padding: 0.5rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+}
+
+.day-tab small {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.day-tab.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.day-tab.active small {
+  color: #e6f2ee;
+}
+
+@media (max-width: 860px) {
+  .desktop-schedule {
+    display: none;
+  }
+
+  .mobile-schedule {
+    display: block;
+  }
+}

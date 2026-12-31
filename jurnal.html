@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1b6b54" />
+    <title>Jurnal · Jurnal Guru SD</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="assets/icons/icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon.png" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+  </head>
+  <body>
+    <aside id="sidebar"></aside>
+    <main class="main">
+      <header class="page-header">
+        <div>
+          <h1>Jurnal Mengajar</h1>
+          <p class="muted">Catat, lihat, dan kelola riwayat jurnal harian.</p>
+        </div>
+        <button class="btn btn-primary" id="add">
+          <i data-lucide="plus"></i> Isi Jurnal Baru
+        </button>
+      </header>
+      <form class="filters card" id="filters">
+        <label>
+          <span>Bulan</span>
+          <input type="month" name="month" />
+        </label>
+        <label>
+          <span>Kelas</span>
+          <select name="classId"></select>
+        </label>
+        <label>
+          <span>Mata pelajaran</span>
+          <select name="subjectId"></select>
+        </label>
+        <label>
+          <span>Cari jurnal</span>
+          <input
+            type="search"
+            name="q"
+            placeholder="Ketik materi, kegiatan, atau catatan…"
+          />
+        </label>
+      </form>
+      <section class="card" id="list" aria-live="polite"></section>
+    </main>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="js/pages/jurnal.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1b6b54" />
+    <title>Rekap · Jurnal Guru SD</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="assets/icons/icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon.png" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+  </head>
+  <body>
+    <aside id="sidebar"></aside>
+    <main class="main">
+      <header class="page-header">
+        <div>
+          <h1>Rekap Bulanan</h1>
+          <p class="muted" id="period"></p>
+        </div>
+        <div class="actions">
+          <label class="inline">
+            <span>Bulan</span>
+            <input type="month" id="bulan" aria-label="Pilih bulan" />
+          </label>
+          <button class="btn btn-primary" id="export">
+            <i data-lucide="download"></i> Unduh Excel
+          </button>
+        </div>
+      </header>
+      <section id="stats" class="stats" aria-label="Ringkasan bulanan"></section>
+      <section class="card">
+        <h2>Per Kelas dan Mata Pelajaran</h2>
+        <div id="summary"></div>
+      </section>
+      <section class="card">
+        <h2>Rincian Jurnal</h2>
+        <div id="detail"></div>
+      </section>
+    </main>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
+    <script type="module" src="js/pages/rekap.js"></script>
+  </body>
+</html>
